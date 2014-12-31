@@ -1,1 +1,2 @@
-Welcome to the CSC-582-3-W15-Group wiki!
+# Documentation
+[JavaDocs](http://egeis.github.io/CSC-582-3-W15-Group/)
